@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2
+
+- Simplified tile trays to show counts and playable tiles only; removed redundant labels and visible placement guidance.
+- Unified the winning dialog heading to “Congratulations!” and retained screen-reader status announcements.
+- Preserve existing saved boards and round order.
+
 ## 1.0.1
 
 - Removed visible edition labels and names, including from the completion message.

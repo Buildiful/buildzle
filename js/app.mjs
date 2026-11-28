@@ -1,5 +1,5 @@
-import {SIZE,CORAL,TEAL,emptyBoard,counts,validate,shuffled} from './game.mjs?v=1.0.1';
-import {EDITIONS} from './editions.mjs?v=1.0.1';
+import {SIZE,CORAL,TEAL,emptyBoard,counts,validate,shuffled} from './game.mjs?v=1.0.2';
+import {EDITIONS} from './editions.mjs?v=1.0.2';
 const $=id=>document.getElementById(id), boardEl=$('board'), colorName=v=>v===CORAL?'Coral':'Teal';
 const KEY='buildzle.v1.0.1.game', OLD_KEY='buildzle.v1.game';
 const editionsByUID=new Map(EDITIONS.map(e=>[e.uid,e]));
